@@ -17,8 +17,8 @@ from telethon.tl.types import (
 )
 
 # API
-api_id = 30071429
-api_hash = "1e2942cf8ca2ddd5a86acf7bb33ae75c"
+api_id = 23737953
+api_hash = "a5c4accaf4f6ee96d852312906250e06"
 
 # Admin usernames
 CREATEGROUP_ADMIN = "hupke"
