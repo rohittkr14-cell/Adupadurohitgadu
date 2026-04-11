@@ -22,7 +22,7 @@ api_hash = "a5c4accaf4f6ee96d852312906250e06"
 
 # Admin usernames
 CREATEGROUP_ADMIN = "hupke"
-CREATEADU_ADMIN = "abtiee"
+CREATEADU_ADMIN = "whoopie"
 
 # AWS-compatible PFP paths (files must exist in same folder as script)
 PFP1 = "pfp.jpg"
